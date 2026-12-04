@@ -1,1 +1,22 @@
+# Virtual environment
+.venv/
+venv/
 
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Generated test file
+hello.txt
+
+# IDE
+.vscode/
+.idea/
